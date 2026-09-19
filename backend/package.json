@@ -15,5 +15,8 @@
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "oracledb": "^7.0.0"
+  },
+  "allowScripts": {
+    "oracledb@7.0.1": true
   }
 }
